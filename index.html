@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Sistema de Control de Rescates Animales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="navbar-brand">RescateAnimal — Panel Central</a>
+    <nav aria-label="Navegación principal">
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="nav-link active">Dashboard</a></li>
+        <li><a href="reportar.html" class="nav-link">Reportar Rescate</a></li>
+        <li><a href="rescates.html" class="nav-link">Gestión de Rescates</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div>
+        <h1>Dashboard de Rescates y Adopciones</h1>
+        <p>Monitoreo en tiempo real de alertas activas, atención veterinaria y hogares temporales.</p>
+      </div>
+      <a href="reportar.html" class="btn btn-primary">+ Nuevo Reporte</a>
+    </section>
+
+    <section class="kpi-grid" aria-label="Indicadores generales">
+      <article class="kpi-card urgent">
+        <div class="kpi-title">Urgencia Alta</div>
+        <div class="kpi-value">4</div>
+      </article>
+      <article class="kpi-card warning">
+        <div class="kpi-title">En Tratamiento</div>
+        <div class="kpi-value">9</div>
+      </article>
+      <article class="kpi-card success">
+        <div class="kpi-title">Listos para Adopción</div>
+        <div class="kpi-value">14</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-title">Adopciones del Mes</div>
+        <div class="kpi-value">21</div>
+      </article>
+    </section>
+
+    <section class="card-grid" aria-label="Casos recientes">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Canela (Canino)</h2>
+          <span class="badge badge-high">Urgencia Alta</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Sector: Barrio Central • Edad est.: 2 años</p>
+          <p>Rescatada con lesión leve en extremidad anterior derecha. Requiere valoración veterinaria prioritaria.</p>
+        </div>
+        <div class="card-footer">
+          <a href="rescates.html" class="btn btn-secondary">Ficha Clínica</a>
+          <a href="rescates.html" class="btn btn-primary">Asignar Rescatista</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Michi (Felino)</h2>
+          <span class="badge badge-medium">Urgencia Media</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Sector: Parque Lineal • Edad est.: 8 meses</p>
+          <p>Encontrado deshidratado y sin collar identificativo. Actualmente estabilizado en hogar temporal.</p>
+        </div>
+        <div class="card-footer">
+          <a href="rescates.html" class="btn btn-secondary">Ficha Clínica</a>
+          <a href="rescates.html" class="btn btn-primary">Actualizar Estado</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Rocky (Canino)</h2>
+          <span class="badge badge-low">Urgencia Baja</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Sector: Refugio Norte • Edad est.: 1 año</p>
+          <p>Vacunado, esterilizado y con esquema médico completo. Sociable y listo para adopción responsable.</p>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn btn-danger">Archivar</button>
+          <a href="rescates.html" class="btn btn-primary">Iniciar Adopción</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Sistema de Control de Rescates y Adopciones Animales • Actividad #6 Responsive Web Design
+  </footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportar Rescate | Sistema de Control de Rescates Animales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="navbar-brand">RescateAnimal — Panel Central</a>
+    <nav aria-label="Navegación principal">
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="nav-link">Dashboard</a></li>
+        <li><a href="reportar.html" class="nav-link active">Reportar Rescate</a></li>
+        <li><a href="rescates.html" class="nav-link">Gestión de Rescates</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div>
+        <h1>Registrar Nuevo Reporte de Rescate</h1>
+        <p>Complete los datos del avistamiento para asignar una brigada de atención veterinaria.</p>
+      </div>
+      <a href="index.html" class="btn btn-secondary">Volver al Dashboard</a>
+    </section>
+
+    <section class="form-card">
+      <form action="#" method="post" class="form-grid">
+        <div class="form-group">
+          <label for="animal-nombre" class="form-label">Nombre o Código del Animal</label>
+          <input type="text" id="animal-nombre" name="animal-nombre" class="form-control" placeholder="Ej. Luna - Caso #108" required>
+        </div>
+
+        <div class="form-group">
+          <label for="especie" class="form-label">Especie</label>
+          <select id="especie" name="especie" class="form-control" required>
+            <option value="">Seleccione una especie...</option>
+            <option value="canino">Canino</option>
+            <option value="felino">Felino</option>
+            <option value="otro">Otra especie doméstica</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="urgencia" class="form-label">Nivel de Urgencia</label>
+          <select id="urgencia" name="urgencia" class="form-control" required>
+            <option value="alta">Urgencia Alta (Herido / Riesgo vital)</option>
+            <option value="media">Urgencia Media (Desnutrición / Abandono)</option>
+            <option value="baja">Urgencia Baja (Resguardo preventivo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ubicacion" class="form-label">Ubicación del Avistamiento</label>
+          <input type="text" id="ubicacion" name="ubicacion" class="form-control" placeholder="Ej. Av. Alejandro Labaka, El Coca" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="descripcion" class="form-label">Observaciones Clínicas y Estado Físico</label>
+          <textarea id="descripcion" name="descripcion" rows="4" class="form-control" placeholder="Describa lesiones visibles, comportamiento y referencias del lugar..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-secondary">Limpiar Formulario</button>
+          <button type="submit" class="btn btn-primary">Enviar Reporte de Rescate</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Sistema de Control de Rescates y Adopciones Animales • Actividad #6 Responsive Web Design
+  </footer>
+</body>
+</html>

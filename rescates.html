@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Rescates | Sistema de Control de Rescates Animales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="navbar-brand">RescateAnimal — Panel Central</a>
+    <nav aria-label="Navegación principal">
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="nav-link">Dashboard</a></li>
+        <li><a href="reportar.html" class="nav-link">Reportar Rescate</a></li>
+        <li><a href="rescates.html" class="nav-link active">Gestión de Rescates</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div>
+        <h1>Expedientes Activos de Rescate y Adopción</h1>
+        <p>Filtre y gestione el seguimiento médico y proceso de adopción de cada ejemplar.</p>
+      </div>
+      <a href="reportar.html" class="btn btn-primary">+ Registrar Caso</a>
+    </section>
+
+    <section class="card-grid" aria-label="Listado completo de rescates">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Canela (Canino)</h2>
+          <span class="badge badge-high">Urgencia Alta</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Código: #RES-041 • Clínica Asociada Norte</p>
+          <p>En radiografía de control y vendaje ortopédico. Pronóstico favorable en 15 días.</p>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn btn-secondary">Ver Historial</button>
+          <button type="button" class="btn btn-primary">Actualizar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Michi (Felino)</h2>
+          <span class="badge badge-medium">Urgencia Media</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Código: #RES-042 • Hogar Temporal #08</p>
+          <p>Tratamiento antiparasitario iniciado. Pendiente refuerzo de vacuna triple felina.</p>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn btn-secondary">Ver Historial</button>
+          <button type="button" class="btn btn-primary">Actualizar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Rocky (Canino)</h2>
+          <span class="badge badge-low">Urgencia Baja</span>
+        </div>
+        <div class="card-body">
+          <p class="card-meta">Código: #RES-039 • Refugio Central</p>
+          <p>Apto para familia con niños y otras mascotas. Documentación de adopción verificada.</p>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn btn-danger">Cerrar Caso</button>
+          <button type="button" class="btn btn-primary">Asignar Adoptante</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Sistema de Control de Rescates y Adopciones Animales • Actividad #6 Responsive Web Design
+  </footer>
+</body>
+</html>
